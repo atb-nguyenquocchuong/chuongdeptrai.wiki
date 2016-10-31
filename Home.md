@@ -36,14 +36,14 @@ can append “_” to class members to distinguish them from local variables.
 
 + Thứ tự mệnh đề  trong câu điều kiện if ()
 + Thứ tự của các khối lệnh if/else
-  Ưu tiên các mệnh đề khẳng định hơn mệnh đề phủ định
-  Ưu tiên thực hiện các trường hợp đơn giản trước
-  Ưu tiên xử lý các trường hợp đáng chú ý trước
+  Ưu tiên các mệnh đề khẳng định hơn mệnh đề phủ định  
+  Ưu tiên thực hiện các trường hợp đơn giản trước  
+  Ưu tiên xử lý các trường hợp đáng chú ý trước  
 + Hạn chế sử dụng do/while
 + Gọi lệnh return để trả về giá trị sớm trong hàm
 + Hạn chế sử dụng lệnh goto
-+ Giảm các cấp lệnh lồng nhau
-  Sử dụng cách trả về kết quả sớm qua return
-  Bỏ lệnh lồng nhau trong các vòng lặp
++ Giảm các cấp lệnh lồng nhau  
+  Sử dụng cách trả về kết quả sớm qua return  
+  Bỏ lệnh lồng nhau trong các vòng lặp  
 
   
